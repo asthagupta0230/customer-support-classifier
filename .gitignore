@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+data/raw/
+notebooks/
+app/
+test.py
+inspect_dataset.py
+download_dataset.py
+*.log
